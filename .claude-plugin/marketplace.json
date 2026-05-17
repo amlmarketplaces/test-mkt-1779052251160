@@ -1,0 +1,16 @@
+{
+  "name": "test-mkt-1779052251160",
+  "owner": {
+    "name": "AML CrossOrg Test"
+  },
+  "description": "AML cross-org test marketplace — disposable.",
+  "plugins": [
+    {
+      "name": "test-plg-1779052251160",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/test-plg-1779052251160.git"
+      }
+    }
+  ]
+}
